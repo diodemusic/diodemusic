@@ -1,6 +1,6 @@
 # Kieran
 
-Full time software engineer at Raytheon UK focusing on Python backend development.
+Full time software engineer focusing on Python backend development.
 
 ## What I've built
 
